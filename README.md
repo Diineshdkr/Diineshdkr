@@ -1,7 +1,7 @@
 # Hi, I'm Dinesh Kumar Reddy Nandimandalam 👋
 
 **Data Engineer** · Hyderabad, India  
-M.S. Information Technology — Clark University (GPA 3.69)
+M.S. Information Technology — Clark University
 
 ---
 
